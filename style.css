@@ -1,0 +1,42 @@
+:root {
+  --brand-primary: #0d6dfd48;
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+.section-title {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+ 
+.project-card .card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+
+body {
+  scroll-behavior: smooth;
+}
+
+.hero-avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 5px solid #fff;
+}
+
+.section-title {
+  font-weight: 700;
+  color: #d9dde3; /* Bootstrap blue */
+}
+
+.rounded-circle {
+  height: 384px !important; 
+}
+
+.h-400 {
+  height: 200px !important;
+}
